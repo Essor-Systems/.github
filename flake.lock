@@ -71,6 +71,22 @@
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
       }
     },
+    "nixpkgs-arbitre": {
+      "locked": {
+        "lastModified": 1798311051,
+        "narHash": "sha256-OsejcWMoEGDmCpDKP2ioFSO+vM6n4u5s5HziazrNn7o=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "b63c093b4bd67c89d9f0b07c49d16f69b65b5f7f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "master",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "flake-parts": "flake-parts",
@@ -102,14 +118,15 @@
         "nixpkgs": [
           "nixpkgs"
         ],
+        "nixpkgs-arbitre": "nixpkgs-arbitre",
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1797251929,
-        "narHash": "sha256-pwIkFw7/JnLR/vMhC0Mp78HQM1/af/VntXJ3MavxRXE=",
+        "lastModified": 1798311464,
+        "narHash": "sha256-s+om/5Sf63qbnksZpwOfdL/JvKQShrgnN4S2+hlEwxA=",
         "owner": "Malix-Labs",
         "repo": "Template-Nix",
-        "rev": "74d7cda9cd39813063b5731674621a31d2d7afdf",
+        "rev": "45aeb461e6cf1abf9d37551e667e0346f47bdd65",
         "type": "github"
       },
       "original": {
